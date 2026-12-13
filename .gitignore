@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+.nyc_output
+cypress/screenshots
+cypress/videos
+cypress/downloads
+*.log
+.DS_Store
+desktop.ini
